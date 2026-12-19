@@ -1,9 +1,9 @@
-# BEGINNER FRONTEND DEVELOPER
+# MIDDLE FRONTEND DEVELOPER
 ### Hello, nice to meet you here! My name is Azbukin Daniil 👋🏻!
 
-- 🎓 I'm studying at the technical university called "RTU MIREA" (visual programming).
+- 💻 Currently working as a FullStack Developer in TV Channels CTC, CTCLOVE, CTCKids, Domashniy, CheTV etc
+- 🎓 Graduated technical university called "RTU MIREA" (visual programming).
 - 🌐 Excited about creating and developing websites.
-- 💻 Currently working on clothes shop website using ReactJS, Express and Redux.
 - 💬 How to reach me: &nbsp; <a href="mailto:azbukin2003@gmail.com"><img alt="gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 ### TOP LANGUAGES <br />
@@ -36,7 +36,7 @@
 <!--   <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" /> -->
 </p>
 
-### PROJECTS
+### SOME OLD UNIVEWRSITY PROJECTS
 - <a href="https://github.com/MalakaVoid/Sites">Beginner projects and full PHP website</a>
 - <a href="https://github.com/MalakaVoid/SNEAKJOY-site">SNEAKJOY website for mirea(backend in progress)</a>
 - <a href="https://github.com/MalakaVoid/GarbigeTakerSite">Landing page in 2 days for a friend</a>
